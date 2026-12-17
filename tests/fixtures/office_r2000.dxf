@@ -1,0 +1,368 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1015
+  9
+$INSUNITS
+ 70
+6
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+ 70
+5
+  0
+LAYER
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+DUCT
+ 70
+0
+ 62
+4
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+ROOM
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+TEXT
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+LIGHTING
+ 70
+0
+ 62
+30
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  8
+0
+  2
+*Model_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Model_Space
+  0
+ENDBLK
+  8
+0
+  0
+BLOCK
+  8
+0
+  2
+LIGHT
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+LIGHT
+  0
+CIRCLE
+  8
+0
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+0.3
+  0
+LINE
+  8
+0
+ 10
+-0.3
+ 20
+-0.3
+ 30
+0
+ 11
+0.3
+ 21
+0.3
+ 31
+0
+  0
+LINE
+  8
+0
+ 10
+-0.3
+ 20
+0.3
+ 30
+0
+ 11
+0.3
+ 21
+-0.3
+ 31
+0
+  0
+ATTDEF
+  8
+0
+ 10
+0
+ 20
+0
+ 40
+0.2
+  1
+
+  2
+ID
+  3
+Id?
+  0
+ENDBLK
+  8
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+A1
+100
+AcDbEntity
+  8
+DUCT
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+0
+ 20
+0
+ 10
+10
+ 20
+0
+ 42
+0.41421356
+ 10
+12
+ 20
+2
+ 10
+12
+ 20
+8
+  0
+LWPOLYLINE
+  5
+A1
+100
+AcDbEntity
+  8
+ROOM
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+20
+ 20
+0
+ 10
+20
+ 20
+10
+ 10
+0
+ 20
+10
+  0
+ARC
+  8
+DUCT
+210
+0
+220
+0
+230
+-1
+ 10
+-15
+ 20
+5
+ 30
+0
+ 40
+2
+ 50
+0
+ 51
+90
+  0
+MTEXT
+  8
+TEXT
+ 10
+1
+ 20
+9
+ 30
+0
+ 40
+0.5
+ 71
+1
+  1
+{\fArial|b1;Office}\P2nd floor \U+D68C\U+C758\U+C2E4
+  0
+INSERT
+  8
+LIGHTING
+  2
+LIGHT
+ 10
+3
+ 20
+3
+ 30
+0
+ 70
+3
+ 71
+2
+ 44
+4
+ 45
+3
+  0
+INSERT
+  8
+LIGHTING
+ 66
+1
+  2
+LIGHT
+ 10
+18
+ 20
+8
+ 30
+0
+  0
+ATTRIB
+  8
+LIGHTING
+ 10
+18.4
+ 20
+8
+ 30
+0
+ 40
+0.2
+  1
+L-17
+  2
+ID
+ 70
+0
+  0
+SEQEND
+  8
+LIGHTING
+  0
+CIRCLE
+  8
+ROOM
+420
+16744448
+ 10
+10
+ 20
+5
+ 30
+0
+ 40
+0.5
+  0
+HATCH
+  8
+ROOM
+  2
+SOLID
+  0
+ENDSEC
+  0
+EOF

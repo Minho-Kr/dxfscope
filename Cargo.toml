@@ -1,0 +1,15 @@
+[package]
+name = "dxfscope"
+version = "0.1.0"
+edition = "2021"
+authors = ["Minho"]
+description = "DXF CAD viewer/converter: info, SVG/PNG export, offline HTML viewer with measuring, revision diff and quantity takeoff"
+license = "LicenseRef-Proprietary"
+publish = false
+repository = "https://github.com/Minho-Kr/dxfscope"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+tiny-skia = { version = "0.11", default-features = false, features = ["std", "simd", "png-format"] }
+encoding_rs = "0.8"

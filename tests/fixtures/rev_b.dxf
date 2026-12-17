@@ -1,0 +1,208 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$INSUNITS
+ 70
+4
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+ 70
+4
+  0
+LAYER
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+WALL
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+HVAC
+ 70
+0
+ 62
+4
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+TEXT
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LINE
+  8
+WALL
+ 10
+0
+ 20
+0
+ 30
+0
+ 11
+100
+ 21
+0
+ 31
+0
+  0
+LINE
+  8
+WALL
+ 10
+100
+ 20
+0
+ 30
+0
+ 11
+100
+ 21
+50
+ 31
+0
+  0
+LINE
+  8
+WALL
+ 10
+100
+ 20
+50
+ 30
+0
+ 11
+0
+ 21
+50
+ 31
+0
+  0
+LINE
+  8
+WALL
+ 10
+0
+ 20
+50
+ 30
+0
+ 11
+0
+ 21
+0
+ 31
+0
+  0
+CIRCLE
+  8
+HVAC
+ 10
+25
+ 20
+25
+ 30
+0
+ 40
+5
+  0
+CIRCLE
+  8
+HVAC
+ 10
+60
+ 20
+25
+ 30
+0
+ 40
+5
+  0
+CIRCLE
+  8
+HVAC
+ 10
+90
+ 20
+40
+ 30
+0
+ 40
+5
+  0
+TEXT
+  8
+TEXT
+ 10
+5
+ 20
+45
+ 30
+0
+ 40
+3
+  1
+REV B
+ 50
+0
+  0
+LINE
+  8
+WALL
+ 10
+50
+ 20
+0
+ 30
+0
+ 11
+50
+ 21
+50
+ 31
+0
+  0
+ENDSEC
+  0
+EOF
