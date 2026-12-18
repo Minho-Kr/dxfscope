@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "DXF CAD viewer/converter: info, SVG/PNG export, offline HTML viewer with measuring, revision diff and quantity takeoff"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 publish = false
 repository = "https://github.com/Minho-Kr/dxfscope"
 
